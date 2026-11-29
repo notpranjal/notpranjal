@@ -54,8 +54,14 @@ I'm a developer exploring the intersection of full-stack development and AI. I e
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=notpranjal&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Pranjal's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=notpranjal&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=notpranjal&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&bg_color=0d1117" alt="Pranjal's GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=notpranjal&layout=compact&hide_border=true&theme=transparent&title_color=3fb950&text_color=c9d1d9&bg_color=0d1117" alt="Most used languages" />
+
+</div>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=notpranjal&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
 
 </div>
 
@@ -65,6 +71,6 @@ I'm a developer exploring the intersection of full-stack development and AI. I e
 
 *Always learning. Always building.*
 
-![Profile views](https://komarev.com/ghpvc/?username=notpranjal&style=flat&color=2563EB&label=Profile%20views)
+![Profile views](https://komarev.com/ghpvc/?username=notpranjal&style=flat&color=2EA043&label=Profile%20views)
 
 </div>
