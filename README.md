@@ -8,6 +8,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/notpranjal)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:pranjal2004jaiswal@gmail.com)
 
+**Open to internships and website projects.**
+
 </div>
 
 ---
@@ -51,13 +53,6 @@ I'm a developer exploring the intersection of full-stack development and AI. I e
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 
 ## GitHub activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=notpranjal&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&bg_color=0d1117" alt="Pranjal's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=notpranjal&layout=compact&hide_border=true&theme=transparent&title_color=3fb950&text_color=c9d1d9&bg_color=0d1117" alt="Most used languages" />
-
-</div>
 
 <div align="center">
 
