@@ -66,6 +66,11 @@ I'm a developer exploring the intersection of full-stack development and AI. I e
 
 *Always learning. Always building.*
 
-![Profile views](https://komarev.com/ghpvc/?username=notpranjal&style=flat&color=2EA043&label=Profile%20views)
+<details>
+<summary><picture><img alt="Profile views" src="https://komarev.com/ghpvc/?username=notpranjal&amp;style=flat&amp;color=2EA043&amp;label=Profile%20views"></picture> &nbsp; How are views counted?</summary>
+
+The counter goes up each time GitHub requests this badge from [Komarev](https://github.com/antonkomarev/github-profile-views-counter#faq). Repeat visits and refreshes can count more than once. The total counts requests, so it can't tell me how many different people visited or who they were.
+
+</details>
 
 </div>
